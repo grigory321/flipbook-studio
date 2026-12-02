@@ -51,7 +51,7 @@ export const fr = {
   'try.page': 'Page {n}',
   'try.pages': 'Pages',
   'try.more':
-    'Continue dans l’app, avec jusqu’à 9999 pages, du son et l’export.',
+    'Continue dans l’app, sans limite de pages, avec le son et l’export.',
   'tools.title': 'Tous les outils,|dans une trousse.',
   'tools.lead':
     'Des pointes classiques de Flipnote aux pinceaux aquarelle et néon. Choisis ce qui va avec ton dessin.',
@@ -69,7 +69,7 @@ export const fr = {
   'tools.image': 'Transforme une photo ou un dessin en points sur la page.',
   'tools.dot': 'Peins case par case sur une grille.',
   'tools.brushes': '19 pinceaux artistiques',
-  'film.title': 'Jusqu’à|9999 pages.',
+  'film.title': 'Des pages|sans limite.',
   'film.lead':
     'Les pages s’alignent comme une pellicule. Appui long pour les réordonner. Tout ce qu’il faut pour faire bouger.',
   'film.onion': 'Pelure d’oignon',
@@ -92,7 +92,7 @@ export const fr = {
   'sound.se': 'Effets',
   'notes.title': 'Trois sortes|de flipbook.',
   'notes.free':
-    '512×384 et 4 autres|Jusqu’à 9999|De 1 à 8|12 stylos, 6 papiers|.ugb',
+    '512×384 et 4 autres|Sans limite|De 1 à 8|12 stylos, 6 papiers|.ugb',
   'notes.dsi': '256×192|Jusqu’à 999|2|Noir, blanc, rouge, bleu|.ppm (DSi)',
   'notes.3ds': '310×230|Jusqu’à 999|3|6|.kwz (3DS)',
   'share.title': 'Fini ?|Montre-le à tous.',

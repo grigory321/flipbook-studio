@@ -49,7 +49,7 @@ export const en = {
   'try.stop': 'Stop',
   'try.page': 'Page {n}',
   'try.pages': 'Pages',
-  'try.more': 'Keep going in the app, with up to 9999 pages, sound and export.',
+  'try.more': 'Keep going in the app, with no page limit, sound and export.',
   'tools.title': 'Every tool,|in one pencil case.',
   'tools.lead':
     'From classic Flipnote pen tips to watercolor and neon art brushes. Pick whatever fits the drawing.',
@@ -66,7 +66,7 @@ export const en = {
   'tools.image': 'Turn a photo or a drawing into dots on the page.',
   'tools.dot': 'Paint square by square on a grid.',
   'tools.brushes': '19 art brushes',
-  'film.title': 'Up to|9999 pages.',
+  'film.title': 'No limit|on pages.',
   'film.lead':
     'Pages line up like film. Long-press to reorder. Everything you need to make things move.',
   'film.onion': 'Onion skin',
@@ -88,7 +88,7 @@ export const en = {
   'sound.bgm': 'BGM',
   'sound.se': 'Effects',
   'notes.title': 'Three kinds|of flipbook.',
-  'notes.free': '512×384 and 4 more|Up to 9999|1 to 8|12 pens, 6 papers|.ugb',
+  'notes.free': '512×384 and 4 more|No limit|1 to 8|12 pens, 6 papers|.ugb',
   'notes.dsi': '256×192|Up to 999|2|Black, white, red, blue|.ppm (DSi)',
   'notes.3ds': '310×230|Up to 999|3|6|.kwz (3DS)',
   'share.title': 'Done? Show|everyone.',

@@ -96,7 +96,7 @@ export const PROFILES: Readonly<Record<ProfileId, Profile>> = {
       { id: 'square', width: 480, height: 480 },
       { id: 'large', width: 1280, height: 720 },
     ],
-    maxPages: 9999,
+    maxPages: Number.POSITIVE_INFINITY,
     minLayers: 1,
     maxLayers: 8,
     defaultLayers: 2,

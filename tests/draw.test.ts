@@ -414,3 +414,12 @@ test('塗り: 半端な座標から塗っても止まらずに塗れる', () => 
   assert.equal(surface.plane[7 * 20 + 5], surface.value)
   assert.ok(surface.plane.every(value => value === surface.value))
 })
+
+test('編集: ノーマルモードはページ数に上限がない', () => {
+  const note = Note.create({ title: 't', profile: 'free' })
+  const editor = new Editor(note)
+
+  assert.ok(editor.addPages(10000))
+  assert.equal(note.frames.count, 10001)
+  assert.ok(editor.canAddPages(1))
+})

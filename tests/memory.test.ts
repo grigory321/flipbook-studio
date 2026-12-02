@@ -116,7 +116,7 @@ test('履歴: 9999 ページ 8 レイヤーで全ページの置き換えを重�
   while (note.frames.layers < note.profile.maxLayers) editor.addLayer()
 
   assert.equal(note.frames.layers, 8)
-  assert.ok(editor.addPages(note.profile.maxPages - 1))
+  assert.ok(editor.addPages(9998))
 
   const count = editor.pageCount
 
@@ -165,7 +165,7 @@ test('ノート情報: 大きすぎる用紙やレイヤー、ページの数は
   assert.throws(() => meta({ ...dsi, layers: [{}, {}, {}] }), /レイヤーの数/)
 
   assert.doesNotThrow(() => checkPages(meta({}), 9999))
-  assert.throws(() => checkPages(meta({}), 10000), /ページの数/)
+  assert.doesNotThrow(() => checkPages(meta({}), 100000))
   assert.throws(() => checkPages(meta({}), 0), /ページの数/)
   assert.throws(() => checkPages(meta(dsi), 1000), /ページの数/)
 })
